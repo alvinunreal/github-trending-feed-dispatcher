@@ -1,5 +1,5 @@
 const WORKFLOW_DISPATCH_URL =
-  "https://api.github.com/repos/alvinunreal/github-trending-api-managed/actions/workflows/run.yml/dispatches";
+  "https://api.github.com/repos/alvinreal/github-trending-api-managed/actions/workflows/run.yml/dispatches";
 
 export default {
   async scheduled(_controller, env) {
